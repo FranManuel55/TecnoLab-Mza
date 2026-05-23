@@ -1,0 +1,7 @@
+{
+  "title": "Servicio Técnico iPhone",
+  "description": "Reparación profesional de pantallas, baterías, parlantes, botones y más. Diagnosticamos y solucionamos cualquier problema.",
+  "icon": "smartphone",
+  "features": ["Pantalla rota o dañada", "Cambio de batería", "Parlante y micrófono", "Botones de volumen/power", "Cámara frontal y trasera"],
+  "featured": true
+}
